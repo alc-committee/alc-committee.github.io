@@ -2,3 +2,6 @@
 @media(max-width:760px){.hero{background-position:center,55% 52%;background-image:linear-gradient(rgba(8,25,45,.62),rgba(8,25,45,.62)),url("venue-photo.jpg")}}
 
 .hero h1,.hero .eyebrow,.hero-meta strong{text-shadow:0 1px 3px rgba(0,0,0,.38)}
+
+/* Urgent venue change announcement */
+.venue-change-notice{background:#fff3cd;color:#553b00;border-bottom:3px solid #d18c00;padding:20px 0}.venue-change-notice h2{font-size:clamp(1.1rem,2.6vw,1.45rem);margin:0 0 7px;font-weight:800}.venue-change-notice p{margin:0;line-height:1.8}.venue-change-notice strong{font-weight:800;text-decoration:underline;text-underline-offset:3px}.hero-meta small{display:block;margin-top:7px;font-size:.81rem;color:#fff;opacity:.88}.venue-box small{margin-top:10px;line-height:1.5;opacity:.85}
